@@ -1,0 +1,21 @@
+[INFO] Application starting up
+[INFO] Loading configuration from config.yaml
+[INFO] Database module initialized
+[WARNING] Config key 'max_retries' not found, using default value 3
+[INFO] Cache module initialized
+[INFO] Server listening on port 8080
+[INFO] Request received: GET /api/health
+[INFO] Request received: GET /api/users
+[ERROR] Failed to serialize response object: AttributeError 'NoneType' has no attribute 'to_dict'
+[INFO] Request received: POST /api/orders
+[WARNING] Deprecated API endpoint /api/orders called; use /api/v2/orders instead
+[ERROR] Failed to serialize response object: AttributeError 'NoneType' has no attribute 'to_dict'
+[INFO] Request received: GET /api/products
+[INFO] Request received: GET /api/health
+[WARNING] Config key 'retry_backoff' not found, using default value 1.5
+[ERROR] Failed to serialize response object: AttributeError 'NoneType' has no attribute 'to_dict'
+[INFO] Request received: GET /api/orders
+[WARNING] Deprecated API endpoint /api/orders called; use /api/v2/orders instead
+[ERROR] Unhandled exception in request handler: KeyError 'user_id'
+[INFO] Request received: GET /api/health
+[WARNING] Memory usage above 80%: currently at 83%

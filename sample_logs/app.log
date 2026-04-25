@@ -1,0 +1,50 @@
+2024-01-15 08:00:01,012 - INFO - app.server - Server starting on port 8080
+2024-01-15 08:00:01,234 - INFO - app.db - Connected to database at db:5432
+2024-01-15 08:00:01,456 - INFO - app.cache - Redis connection established
+2024-01-15 08:01:12,001 - INFO - app.server - GET /api/health 200
+2024-01-15 08:03:45,120 - INFO - app.server - GET /api/users 200
+2024-01-15 08:05:22,334 - WARNING - app.cache - Cache miss rate above threshold: 0.72
+2024-01-15 08:07:10,002 - INFO - app.server - POST /api/orders 201
+2024-01-15 08:09:30,456 - INFO - app.server - GET /api/products 200
+2024-01-15 08:11:05,789 - WARNING - app.db - Slow query detected: SELECT * FROM orders took 2341ms
+2024-01-15 08:12:44,001 - INFO - app.server - GET /api/users/42 200
+2024-01-15 08:14:00,123 - ERROR - app.auth - Token validation failed for user 8371: signature mismatch
+2024-01-15 08:15:30,234 - INFO - app.server - GET /api/products/7 200
+2024-01-15 08:17:11,456 - WARNING - app.cache - Cache miss rate above threshold: 0.81
+2024-01-15 08:18:50,678 - INFO - app.server - DELETE /api/sessions/9fa3b2c1 200
+2024-01-15 08:20:01,890 - ERROR - app.auth - Token validation failed for user 2948: signature mismatch
+2024-01-15 08:21:33,111 - INFO - app.server - GET /api/orders 200
+2024-01-15 08:23:14,222 - WARNING - app.db - Slow query detected: SELECT * FROM products WHERE category=... took 1876ms
+2024-01-15 08:25:00,333 - INFO - app.server - POST /api/users 201
+2024-01-15 08:27:45,444 - ERROR - app.payment - Payment gateway timeout after 30s for transaction 7f3a9c12
+2024-01-15 08:28:01,555 - INFO - app.server - GET /api/health 200
+2024-01-15 08:30:12,666 - INFO - app.server - GET /api/orders/543 200
+2024-01-15 08:32:44,777 - WARNING - app.cache - Cache miss rate above threshold: 0.68
+2024-01-15 08:34:55,888 - ERROR - app.payment - Payment gateway timeout after 30s for transaction 3d8f2a01
+2024-01-15 08:36:00,999 - INFO - app.server - POST /api/checkout 200
+2024-01-15 08:37:30,000 - WARNING - app.db - Connection pool utilization at 88%
+2024-01-15 08:39:10,111 - INFO - app.server - GET /api/users 200
+2024-01-15 08:41:22,222 - ERROR - app.auth - Token validation failed for user 5512: signature mismatch
+2024-01-15 08:43:00,333 - INFO - app.server - GET /api/products 200
+2024-01-15 08:45:30,444 - WARNING - app.db - Slow query detected: SELECT COUNT(*) FROM events took 3120ms
+2024-01-15 08:47:11,555 - INFO - app.server - POST /api/orders 201
+2024-01-15 08:49:00,666 - INFO - app.server - GET /api/health 200
+2024-01-15 08:51:33,777 - WARNING - app.cache - Cache miss rate above threshold: 0.75
+2024-01-15 08:53:44,888 - INFO - app.server - GET /api/users/17 200
+2024-01-15 08:55:00,999 - ERROR - app.payment - Payment gateway timeout after 30s for transaction 2c7e4b88
+2024-01-15 08:57:22,000 - INFO - app.server - GET /api/orders 200
+2024-01-15 08:59:11,111 - WARNING - app.db - Connection pool utilization at 91%
+2024-01-15 09:01:00,222 - INFO - app.server - GET /api/health 200
+2024-01-15 09:03:33,333 - INFO - app.server - POST /api/users 201
+2024-01-15 09:05:44,444 - WARNING - app.cache - Cache miss rate above threshold: 0.70
+2024-01-15 09:07:55,555 - INFO - app.server - GET /api/products 200
+2024-01-15 09:09:00,666 - ERROR - app.db - Query execution error: deadlock detected on table orders
+2024-01-15 09:11:22,777 - INFO - app.server - GET /api/orders/678 200
+2024-01-15 09:13:11,888 - WARNING - app.auth - Rate limit approaching for IP 203.0.113.42: 87/100 requests
+2024-01-15 09:15:00,999 - INFO - app.server - GET /api/users 200
+2024-01-15 09:17:33,000 - ERROR - app.auth - Token validation failed for user 9031: signature mismatch
+2024-01-15 09:19:44,111 - INFO - app.server - POST /api/checkout 201
+2024-01-15 09:21:55,222 - WARNING - app.db - Slow query detected: JOIN on events x orders took 2980ms
+2024-01-15 09:23:00,333 - INFO - app.server - GET /api/health 200
+2024-01-15 09:25:11,444 - INFO - app.server - Server received SIGTERM, initiating graceful shutdown
+2024-01-15 09:25:11,890 - INFO - app.server - Server stopped

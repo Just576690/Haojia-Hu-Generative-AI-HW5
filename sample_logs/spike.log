@@ -1,0 +1,52 @@
+2024-01-15 01:50:01,012 - INFO - app.server - Scheduled maintenance job starting
+2024-01-15 01:50:05,234 - INFO - app.db - Connected to database at db:5432
+2024-01-15 01:51:10,001 - INFO - app.jobs - Nightly report job started
+2024-01-15 01:52:22,120 - INFO - app.jobs - Processing 14823 order records
+2024-01-15 01:53:45,334 - WARNING - app.db - Connection pool utilization at 72%
+2024-01-15 01:54:00,002 - INFO - app.jobs - Processed 5000 records
+2024-01-15 01:55:30,456 - INFO - app.jobs - Processed 10000 records
+2024-01-15 01:56:44,001 - INFO - app.jobs - Processed 14823 records
+2024-01-15 01:57:05,789 - INFO - app.jobs - Nightly report written to /reports/2024-01-15.csv
+2024-01-15 01:58:01,123 - INFO - app.server - GET /api/health 200
+2024-01-15 01:59:30,234 - INFO - app.server - GET /api/health 200
+2024-01-15 02:00:01,100 - INFO - app.jobs - Archive cleanup job starting
+2024-01-15 02:00:03,200 - INFO - app.db - Beginning transaction: bulk DELETE on events
+2024-01-15 02:00:05,300 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 101, max: 100)
+2024-01-15 02:00:06,400 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 101, max: 100)
+2024-01-15 02:00:07,500 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 102, max: 100)
+2024-01-15 02:00:08,600 - ERROR - app.jobs - Archive cleanup job failed: could not acquire database connection
+2024-01-15 02:00:09,700 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 102, max: 100)
+2024-01-15 02:00:10,800 - ERROR - app.server - Request handler exception: database unavailable
+2024-01-15 02:00:11,900 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 103, max: 100)
+2024-01-15 02:00:13,000 - ERROR - app.server - Request handler exception: database unavailable
+2024-01-15 02:00:14,100 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 103, max: 100)
+2024-01-15 02:00:15,200 - ERROR - app.payment - Payment gateway timeout after 30s: upstream not responding
+2024-01-15 02:00:16,300 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 104, max: 100)
+2024-01-15 02:00:17,400 - ERROR - app.server - Request handler exception: database unavailable
+2024-01-15 02:00:19,500 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 104, max: 100)
+2024-01-15 02:00:21,600 - ERROR - app.auth - Session store unavailable: redis connection refused
+2024-01-15 02:00:23,700 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 105, max: 100)
+2024-01-15 02:00:25,800 - ERROR - app.server - Request handler exception: database unavailable
+2024-01-15 02:00:28,900 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 105, max: 100)
+2024-01-15 02:00:31,000 - ERROR - app.payment - Payment gateway timeout after 30s: upstream not responding
+2024-01-15 02:00:33,100 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 106, max: 100)
+2024-01-15 02:00:35,200 - WARNING - app.server - Health check degraded: database not responding
+2024-01-15 02:01:01,300 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 106, max: 100)
+2024-01-15 02:01:15,400 - ERROR - app.server - Request handler exception: database unavailable
+2024-01-15 02:01:30,500 - ERROR - app.db - Connection refused to db:5432: too many clients (current: 107, max: 100)
+2024-01-15 02:01:45,600 - WARNING - app.server - Health check degraded: database not responding
+2024-01-15 02:02:00,700 - INFO - app.db - Database connection pool recovering: released 20 stale connections
+2024-01-15 02:02:10,800 - INFO - app.db - Connection pool utilization down to 45%
+2024-01-15 02:02:30,900 - WARNING - app.db - Connection pool utilization at 52%
+2024-01-15 02:03:00,000 - INFO - app.server - GET /api/health 200
+2024-01-15 02:03:30,100 - INFO - app.server - GET /api/health 200
+2024-01-15 02:04:00,200 - INFO - app.server - Service fully recovered
+2024-01-15 02:05:11,300 - INFO - app.server - GET /api/users 200
+2024-01-15 02:07:22,400 - INFO - app.server - POST /api/orders 201
+2024-01-15 02:09:33,500 - INFO - app.server - GET /api/products 200
+2024-01-15 02:11:44,600 - INFO - app.server - GET /api/health 200
+2024-01-15 02:13:55,700 - INFO - app.server - GET /api/orders 200
+2024-01-15 02:15:00,800 - INFO - app.server - POST /api/checkout 201
+2024-01-15 02:17:11,900 - INFO - app.server - GET /api/users/88 200
+2024-01-15 02:19:22,000 - INFO - app.server - GET /api/products 200
+2024-01-15 02:21:33,100 - INFO - app.server - GET /api/health 200
